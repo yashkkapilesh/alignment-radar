@@ -1,3 +1,4 @@
+import { enhanceHtml } from './presentation.js';
 // Self-contained HTML report. No scripts, no external resources, strict CSP, embedded fonts.
 // All user-derived text is escaped.
 import { esc } from './escape.js';
@@ -214,7 +215,7 @@ function answersHtml(r) {
  * @param {import('../analyze.js').Report} r
  * @returns {string}
  */
-export function renderHtml(r) {
+function raw_renderHtml(r) {
   const h = hero(r);
   const figs = figures(r).map((f) => ({ ...f, label: f.label.replace(/^(person|people) (?=see)/, '').replace('people answered', 'answered') }));
   const band = `<header class="band"><div class="wrap cols">
@@ -276,3 +277,5 @@ ${body}
 
 /** @param {import('../analyze.js').Report} r */
 const badgeMarkdown = (r) => badge(r).markdown;
+
+export function renderHtml(...args) { return enhanceHtml(raw_renderHtml(...args)); }

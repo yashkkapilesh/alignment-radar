@@ -1,0 +1,18 @@
+{
+  "id": "alignment-radar",
+  "title": "Alignment Radar",
+  "category": "planning-launch-operations",
+  "summary": "See where your team agrees\u2014and where it does not.",
+  "useCase": "Collect five strategy answers per person and compare agreement across goals, priorities, success metrics, risks and non-goals.",
+  "output": "Alignment scores, respondent heatmaps, a radar view, evidence-backed findings and downloadable reports and share cards.",
+  "platform": "Browser + Node CLI",
+  "type": "tool",
+  "rank": -60,
+  "helpers": [],
+  "image": "assets/tools/alignment-radar-900.webp",
+  "imageAlt": "Conceptual editorial cover for Alignment Radar.",
+  "repository": "https://github.com/yashkkapilesh/alignment-radar",
+  "download": "downloads/tools/alignment-radar-source.zip",
+  "page": "resources/alignment-radar.html",
+  "launch": "tools/github/alignment-radar/web/"
+}
