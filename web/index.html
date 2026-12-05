@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; object-src 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Do we actually agree? Collect five answers from your team and see where you are aligned, in your browser.">
+<title>alignment-radar: do we actually agree?</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23E4572E'/%3E%3Ccircle cx='16' cy='16' r='11' fill='none' stroke='%23111' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='5' fill='none' stroke='%23111' stroke-width='1.5'/%3E%3Ccircle cx='21' cy='10' r='2.5' fill='%23111'/%3E%3C/svg%3E">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="band">
+  <div class="wrap">
+    <div class="top">
+      <span class="mark">alignment-radar</span>
+      <nav class="tabs" aria-label="Mode">
+        <a href="#analyse" id="tabAnalyse" class="tab">Analyse answers</a>
+        <a href="#answer" id="tabAnswer" class="tab">Answer the survey</a>
+      </nav>
+    </div>
+    <div id="bandAnalyse" class="cols">
+      <div>
+        <p class="kicker" id="kicker"></p>
+        <h1 id="headline">Do we actually agree?</h1>
+        <p class="lede" id="lede"></p>
+        <dl class="figures" id="figures"></dl>
+      </div>
+      <div class="scope">
+        <img id="radar" alt="" width="600" height="540">
+        <ul class="legend" id="legend"></ul>
+      </div>
+    </div>
+    <div id="bandAnswer" class="intro-answer" hidden>
+      <h1 id="surveyTitle">Five questions, five minutes</h1>
+      <p class="lede">Answer in your own words. Nothing is uploaded: you download a small file and send it to whoever runs the survey.</p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="paneAnalyse" aria-label="Analyse answers">
+    <div class="load">
+      <div id="drop" class="drop" tabindex="0">
+        <p class="drop-title">Drop answer files here</p>
+        <p class="drop-sub">JSON files from the survey form, or one CSV export from Google Forms, Typeform or a spreadsheet. Several files merge.</p>
+        <div class="row">
+          <label class="btn primary">Open files<input id="file" type="file" accept=".json,.csv,.tsv,.txt,application/json,text/csv" multiple></label>
+          <button type="button" class="btn" data-example="offsite">Example: leadership offsite</button>
+          <button type="button" class="btn" data-example="squad">Example: checkout squad</button>
+        </div>
+      </div>
+      <div class="side">
+        <p id="source" class="source" role="status"></p>
+        <p id="error" class="error" role="alert" hidden></p>
+        <label class="check"><input type="checkbox" id="redact"> Hide names (show roles)</label>
+        <div class="row" role="group" aria-label="Downloads">
+          <button type="button" class="btn" id="dlHtml">HTML report</button>
+          <button type="button" class="btn" id="dlCard">Share card</button>
+          <button type="button" class="btn" id="dlJson">JSON</button>
+        </div>
+        <p id="toast" class="toast" role="status"></p>
+      </div>
+    </div>
+
+    <h2>Who sees it how</h2>
+    <p class="intro">One row per person. The deeper the colour, the further their answer is from the most common one.</p>
+    <div class="scroll"><table class="heat" id="heat"></table></div>
+    <div class="ramp" id="ramp"></div>
+
+    <h2>What to do about it</h2>
+    <div class="groups" id="findings"></div>
+  </section>
+
+  <section id="paneAnswer" aria-label="Answer the survey" hidden>
+    <form id="form" class="form" novalidate>
+      <div class="pair">
+        <label>Your name<input id="fName" autocomplete="name" maxlength="60"></label>
+        <label>Your role<input id="fRole" autocomplete="organization-title" maxlength="60" placeholder="e.g. Head of Sales"></label>
+      </div>
+      <div id="qFields"></div>
+      <div class="row">
+        <button type="submit" class="btn primary">Download my answers</button>
+        <button type="button" class="btn" id="copyAnswers">Copy as JSON</button>
+      </div>
+      <p id="formMsg" class="toast" role="status"></p>
+      <p class="intro small">Survey leads: share this page with <code>#answer&amp;title=Q1%20planning</code> on the URL to set the title. Collect the files and drop them on Analyse answers.</p>
+    </form>
+  </section>
+</main>
+
+<footer class="wrap">
+  <div class="lockup"><b>alignment-radar</b><span>Part of the PM tools family</span><a href="https://github.com/yashkkapilesh/alignment-radar">github.com/yashkkapilesh/alignment-radar</a></div>
+  <p class="priv">The same engine as <code>npx alignment-radar</code>, running in this tab. No uploads, no storage, no network requests.</p>
+</footer>
+</body>
+</html>

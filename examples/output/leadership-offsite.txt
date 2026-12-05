@@ -1,0 +1,44 @@
+
+  alignment-radar  the Ledgerly Q1 2027 offsite
+  9 people, 5 questions, 51% aligned overall (split)
+
+  33%  agree on the success metric
+  9 people answered 5 questions for the Ledgerly Q1 2027 offsite. 7 of 9 give
+  the same answer on the goal (retention, mid-market). On the success metric
+  answers scatter: 5 different answers.
+
+  Question        Agree                      Most common answer
+  Goal            ████████████████░░░░  78%  7/9 retention, mid-market
+  Top priority    ███████████░░░░░░░░░  56%  5/9 AI, reconciliation       split
+  Success metric  ███████░░░░░░░░░░░░░  33%  3/9 retention                low
+  Biggest risk    █████████░░░░░░░░░░░  44%  4/9 competitors, pricing     split
+  Not doing       █████████░░░░░░░░░░░  44%  4/9 mobile                   low
+
+  Person                        With group  Distance
+  Maya Chen, CEO                    4 of 5       32%
+  Daniel Okafor, VP Product         3 of 5       38%
+  Priya Raman, VP Engineering       2 of 5       64%  sees it differently
+  Tom Becker, Head of Sales         0 of 5       98%  sees it differently
+  Sofia Alvarez, Head of Custo…     3 of 5       47%
+  Liam O'Brien, Head of Market…     3 of 5       67%
+  Aisha Khan, PM, Payments          4 of 5       25%
+  Jonas Weber, PM, Platform         1 of 5       84%  sees it differently
+  Hana Sato, Design Lead            3 of 5       50%
+
+  What to do
+  ● Split on the top priority
+    Get the camps in one room and choose. Rank the candidates in one meeting,
+    staff only the first, and say out loud what moves down.
+  ● Split on the biggest risk
+    Get the camps in one room and choose. Run a 30-minute pre-mortem and agree
+    which single risk gets an owner this period.
+  ● Only 3 of 9 agree on the success metric
+    Choose one success metric with a baseline and a target, and put it at the
+    top of every update.
+  ● Only 4 of 9 agree on what we will not do
+    Publish a short not-doing list and point to it when new requests arrive.
+  ● 2 of 9 could not answer what we will not do
+    Publish a short not-doing list and point to it when new requests arrive.
+
+  Share it   --format html -o report.html   --card card.svg   --badge
+

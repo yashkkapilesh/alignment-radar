@@ -1,0 +1,63 @@
+{
+  "survey": {
+    "title": "the Ledgerly Q1 2027 offsite",
+    "date": "2026-12-01",
+    "questions": ["goal", "priority", "metric", "risk", "notdoing"]
+  },
+  "responses": [
+    { "name": "Maya Chen", "role": "CEO", "answers": {
+      "goal": "Grow net revenue retention in the mid-market to 115%",
+      "priority": "Ship AI invoice matching so month-end close takes hours, not days",
+      "metric": "NRR above 115% by end of Q1",
+      "risk": "Engineering capacity: we are two senior engineers short",
+      "notdoing": "No native mobile app this year" } },
+    { "name": "Daniel Okafor", "role": "VP Product", "answers": {
+      "goal": "Stop mid-market churn and expand seats in existing accounts",
+      "priority": "AI matching for invoices, the copilot for month-end close",
+      "metric": "Activation: time to first reconciled invoice under 3 days",
+      "risk": "Competitors undercutting our pricing",
+      "notdoing": "Mobile app. Not this year." } },
+    { "name": "Priya Raman", "role": "VP Engineering", "answers": {
+      "goal": "Retention. Keep mid-market customers from churning.",
+      "priority": "Reliability: fix the outages and the sync incidents first",
+      "metric": "Uptime 99.95% and zero sev-1 incidents",
+      "risk": "Too few engineers, hiring is behind and on-call is burning people out",
+      "notdoing": "We will not build the mobile app" } },
+    { "name": "Tom Becker", "role": "Head of Sales", "answers": {
+      "goal": "Move upmarket and win enterprise accounts",
+      "priority": "Salesforce and NetSuite integrations so we can close big deals",
+      "metric": "New ARR bookings, 2.4M this quarter",
+      "risk": "SOC 2 is not done and enterprise security reviews stall deals",
+      "notdoing": "" } },
+    { "name": "Sofia Alvarez", "role": "Head of Customer Success", "answers": {
+      "goal": "Net revenue retention up, fewer mid-market customers churning",
+      "priority": "Stability. The outages are why customers leave.",
+      "metric": "Gross revenue retention and renewals",
+      "risk": "Competitors with cheaper pricing pick off our unhappy accounts",
+      "notdoing": "Custom one-off features for single customers" } },
+    { "name": "Liam O'Brien", "role": "Head of Marketing", "answers": {
+      "goal": "Grow pipeline with new logos in mid-market",
+      "priority": "Launch the AI copilot, it is our story for the year",
+      "metric": "Pipeline and new ARR from inbound",
+      "risk": "Competitors launch AI first and we look behind",
+      "notdoing": "No new markets or international expansion" } },
+    { "name": "Aisha Khan", "role": "PM, Payments", "answers": {
+      "goal": "Keep our mid-market customers: retention",
+      "priority": "AI invoice matching",
+      "metric": "Net revenue retention",
+      "risk": "Not sure",
+      "notdoing": "Mobile app" } },
+    { "name": "Jonas Weber", "role": "PM, Platform", "answers": {
+      "goal": "Retain mid-market accounts and reduce churn",
+      "priority": "Pay down tech debt behind the sync outages",
+      "metric": "Activation rate in the first week after onboarding",
+      "risk": "Hiring: platform team capacity is stretched thin",
+      "notdoing": "?" } },
+    { "name": "Hana Sato", "role": "Design Lead", "answers": {
+      "goal": "Mid-market retention",
+      "priority": "AI matching that people trust enough to use",
+      "metric": "NPS from finance admins",
+      "risk": "Competitors with simpler pricing",
+      "notdoing": "International launches, new markets" } }
+  ]
+}

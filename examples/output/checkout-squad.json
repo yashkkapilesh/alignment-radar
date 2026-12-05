@@ -1,0 +1,637 @@
+{
+  "tool": "alignment-radar",
+  "version": "0.1.0",
+  "title": "the checkout squad kickoff",
+  "date": "",
+  "sources": [
+    "examples/checkout-squad.csv"
+  ],
+  "warnings": [],
+  "n": 6,
+  "questions": [
+    {
+      "id": "goal",
+      "label": "What is our goal for this period?",
+      "short": "Goal",
+      "phrase": "the goal",
+      "aligned": 1,
+      "alignedCount": 6,
+      "cohesion": 0.63,
+      "answered": 6,
+      "blank": 0,
+      "camps": [
+        {
+          "label": "conversion, mobile",
+          "size": 6,
+          "share": 1,
+          "members": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "terms": [
+            "#conversion",
+            "#mobile"
+          ],
+          "quote": "Mobile checkout conversion up",
+          "quoteBy": 3
+        }
+      ],
+      "consensus": "conversion, mobile",
+      "split": false,
+      "noConsensus": false
+    },
+    {
+      "id": "priority",
+      "label": "What is our single top priority?",
+      "short": "Top priority",
+      "phrase": "the top priority",
+      "aligned": 0.833,
+      "alignedCount": 5,
+      "cohesion": 0.488,
+      "answered": 6,
+      "blank": 0,
+      "camps": [
+        {
+          "label": "guest checkout",
+          "size": 5,
+          "share": 0.833,
+          "members": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "terms": [
+            "#guest"
+          ],
+          "quote": "Guest checkout without an account",
+          "quoteBy": 0
+        },
+        {
+          "label": "performance",
+          "size": 1,
+          "share": 0.167,
+          "members": [
+            5
+          ],
+          "terms": [
+            "#performance"
+          ],
+          "quote": "Performance: page load on the payment step",
+          "quoteBy": 5
+        }
+      ],
+      "consensus": "guest checkout",
+      "split": false,
+      "noConsensus": false
+    },
+    {
+      "id": "metric",
+      "label": "How will we measure success?",
+      "short": "Success metric",
+      "phrase": "the success metric",
+      "aligned": 1,
+      "alignedCount": 6,
+      "cohesion": 0.431,
+      "answered": 6,
+      "blank": 0,
+      "camps": [
+        {
+          "label": "conversion",
+          "size": 6,
+          "share": 1,
+          "members": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "terms": [
+            "#conversion"
+          ],
+          "quote": "Checkout conversion rate from 41% to 48%",
+          "quoteBy": 0
+        }
+      ],
+      "consensus": "conversion",
+      "split": false,
+      "noConsensus": false
+    },
+    {
+      "id": "risk",
+      "label": "What is the biggest risk?",
+      "short": "Biggest risk",
+      "phrase": "the biggest risk",
+      "aligned": 0.833,
+      "alignedCount": 5,
+      "cohesion": 0.378,
+      "answered": 6,
+      "blank": 0,
+      "camps": [
+        {
+          "label": "payments",
+          "size": 5,
+          "share": 0.833,
+          "members": [
+            0,
+            1,
+            3,
+            4,
+            5
+          ],
+          "terms": [
+            "#payments"
+          ],
+          "quote": "The migration of the payments provider",
+          "quoteBy": 3
+        },
+        {
+          "label": "guest checkout",
+          "size": 1,
+          "share": 0.167,
+          "members": [
+            2
+          ],
+          "terms": [
+            "#guest"
+          ],
+          "quote": "Guest checkout hurting repeat purchase",
+          "quoteBy": 2
+        }
+      ],
+      "consensus": "payments",
+      "split": false,
+      "noConsensus": false
+    },
+    {
+      "id": "notdoing",
+      "label": "What will we not do?",
+      "short": "Not doing",
+      "phrase": "what we will not do",
+      "aligned": 0.833,
+      "alignedCount": 5,
+      "cohesion": 0.522,
+      "answered": 6,
+      "blank": 0,
+      "camps": [
+        {
+          "label": "payments",
+          "size": 5,
+          "share": 0.833,
+          "members": [
+            0,
+            1,
+            3,
+            4,
+            5
+          ],
+          "terms": [
+            "#payments"
+          ],
+          "quote": "No new payment methods",
+          "quoteBy": 1
+        },
+        {
+          "label": "page, cart",
+          "size": 1,
+          "share": 0.167,
+          "members": [
+            2
+          ],
+          "terms": [
+            "page",
+            "cart"
+          ],
+          "quote": "Not redesigning the cart page",
+          "quoteBy": 2
+        }
+      ],
+      "consensus": "payments",
+      "split": false,
+      "noConsensus": false
+    }
+  ],
+  "people": [
+    {
+      "name": "Ines Moreau",
+      "role": "Product Manager",
+      "answers": {
+        "goal": "Raise checkout conversion on mobile web",
+        "priority": "Guest checkout without an account",
+        "metric": "Checkout conversion rate from 41% to 48%",
+        "risk": "The payments provider migration slipping",
+        "notdoing": "No new payment methods beyond Apple Pay"
+      },
+      "distance": [
+        0.214,
+        0.03,
+        0.117,
+        0.149,
+        0.087
+      ],
+      "withMajority": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "blank": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "camp": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "meanDistance": 0.119,
+      "alignedCount": 5,
+      "outlier": false
+    },
+    {
+      "name": "Kofi Mensah",
+      "role": "Engineering Lead",
+      "answers": {
+        "goal": "Lift mobile checkout conversion",
+        "priority": "Guest checkout",
+        "metric": "Conversion rate on mobile checkout",
+        "risk": "Payments provider migration running late",
+        "notdoing": "No new payment methods"
+      },
+      "distance": [
+        0.144,
+        0.03,
+        0.393,
+        0.212,
+        0.032
+      ],
+      "withMajority": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "blank": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "camp": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "meanDistance": 0.162,
+      "alignedCount": 5,
+      "outlier": false
+    },
+    {
+      "name": "Lena Fischer",
+      "role": "Designer",
+      "answers": {
+        "goal": "More people finish checkout on their phones",
+        "priority": "Let people check out as a guest",
+        "metric": "Checkout completion rate",
+        "risk": "Guest checkout hurting repeat purchase",
+        "notdoing": "Not redesigning the cart page"
+      },
+      "distance": [
+        0.2,
+        0.283,
+        0.292,
+        1,
+        0.872
+      ],
+      "withMajority": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "blank": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "camp": [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "meanDistance": 0.529,
+      "alignedCount": 3,
+      "outlier": false
+    },
+    {
+      "name": "Ravi Patel",
+      "role": "Engineer",
+      "answers": {
+        "goal": "Mobile checkout conversion up",
+        "priority": "Guest checkout",
+        "metric": "Conversion rate",
+        "risk": "The migration of the payments provider",
+        "notdoing": "No new payment methods this quarter"
+      },
+      "distance": [
+        0.038,
+        0.03,
+        0.127,
+        0.055,
+        0.032
+      ],
+      "withMajority": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "blank": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "camp": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "meanDistance": 0.056,
+      "alignedCount": 5,
+      "outlier": false
+    },
+    {
+      "name": "Chloe Martin",
+      "role": "Data Analyst",
+      "answers": {
+        "goal": "Increase checkout conversion",
+        "priority": "Guest checkout flow",
+        "metric": "Checkout conversion with a holdout",
+        "risk": "Provider migration delays",
+        "notdoing": "Payment methods stay as they are"
+      },
+      "distance": [
+        0.375,
+        0.195,
+        0.239,
+        0.487,
+        0.197
+      ],
+      "withMajority": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "blank": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "camp": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "meanDistance": 0.299,
+      "alignedCount": 5,
+      "outlier": false
+    },
+    {
+      "name": "Sam Okoro",
+      "role": "Engineer",
+      "answers": {
+        "goal": "Conversion on mobile checkout",
+        "priority": "Performance: page load on the payment step",
+        "metric": "Conversion rate and page load time",
+        "risk": "Migration to the new payments provider",
+        "notdoing": "No new payment methods, no cart redesign"
+      },
+      "distance": [
+        0.038,
+        1,
+        0.48,
+        0.055,
+        0.232
+      ],
+      "withMajority": [
+        true,
+        false,
+        true,
+        true,
+        true
+      ],
+      "blank": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "camp": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "meanDistance": 0.361,
+      "alignedCount": 4,
+      "outlier": false
+    }
+  ],
+  "overall": 0.9,
+  "verdict": "Aligned",
+  "headline": "This team agrees: 90% aligned",
+  "lede": "6 people answered 5 questions for the checkout squad kickoff. 6 of 6 give the same answer on the goal (conversion, mobile).",
+  "lowest": "risk",
+  "highest": "goal",
+  "splits": 0,
+  "outliers": 0,
+  "pairs": {
+    "matrix": [
+      [
+        1,
+        0.709,
+        0.33,
+        0.843,
+        0.543,
+        0.483
+      ],
+      [
+        0.709,
+        1,
+        0.293,
+        0.782,
+        0.486,
+        0.466
+      ],
+      [
+        0.33,
+        0.293,
+        1,
+        0.401,
+        0.228,
+        0.313
+      ],
+      [
+        0.843,
+        0.782,
+        0.401,
+        1,
+        0.567,
+        0.606
+      ],
+      [
+        0.543,
+        0.486,
+        0.228,
+        0.567,
+        1,
+        0.301
+      ],
+      [
+        0.483,
+        0.466,
+        0.313,
+        0.606,
+        0.301,
+        1
+      ]
+    ],
+    "shared": [
+      [
+        5,
+        5,
+        3,
+        5,
+        5,
+        4
+      ],
+      [
+        5,
+        5,
+        3,
+        5,
+        5,
+        4
+      ],
+      [
+        3,
+        3,
+        5,
+        3,
+        3,
+        2
+      ],
+      [
+        5,
+        5,
+        3,
+        5,
+        5,
+        4
+      ],
+      [
+        5,
+        5,
+        3,
+        5,
+        5,
+        4
+      ],
+      [
+        4,
+        4,
+        2,
+        4,
+        4,
+        5
+      ]
+    ],
+    "closest": [
+      0,
+      3,
+      0.843
+    ],
+    "furthest": [
+      2,
+      4,
+      0.228
+    ]
+  },
+  "findings": [
+    {
+      "kind": "shared",
+      "severity": "good",
+      "question": "goal",
+      "title": "Shared: the goal",
+      "detail": "6 of 6 give the same answer: conversion, mobile.",
+      "fix": "Keep repeating it. Agreement fades when nobody says it out loud."
+    },
+    {
+      "kind": "shared",
+      "severity": "good",
+      "question": "priority",
+      "title": "Shared: the top priority",
+      "detail": "5 of 6 give the same answer: guest checkout.",
+      "fix": "Keep repeating it. Agreement fades when nobody says it out loud."
+    },
+    {
+      "kind": "shared",
+      "severity": "good",
+      "question": "metric",
+      "title": "Shared: the success metric",
+      "detail": "6 of 6 give the same answer: conversion.",
+      "fix": "Keep repeating it. Agreement fades when nobody says it out loud."
+    },
+    {
+      "kind": "shared",
+      "severity": "good",
+      "question": "risk",
+      "title": "Shared: the biggest risk",
+      "detail": "5 of 6 give the same answer: payments.",
+      "fix": "Keep repeating it. Agreement fades when nobody says it out loud."
+    },
+    {
+      "kind": "shared",
+      "severity": "good",
+      "question": "notdoing",
+      "title": "Shared: what we will not do",
+      "detail": "5 of 6 give the same answer: payments.",
+      "fix": "Keep repeating it. Agreement fades when nobody says it out loud."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "alignment-radar",
+  "description": "Do we actually agree? Five strategy questions (goal, top priority, success metric, biggest risk, what we won't do), a deterministic misalignment heatmap and radar: \"Only 33% agree on the success metric\". Local survey form, CLI, HTML report, share card. No login, zero dependencies.",
+  "topics": ["product-management", "alignment", "strategy", "leadership", "okrs", "survey", "heatmap", "chief-of-staff", "tf-idf", "cli", "nodejs", "agent-skills"],
+  "homepage": ""
+}

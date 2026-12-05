@@ -1,0 +1,1035 @@
+{
+  "tool": "alignment-radar",
+  "version": "0.1.0",
+  "title": "the Ledgerly Q1 2027 offsite",
+  "date": "2026-12-01",
+  "sources": [
+    "examples/leadership-offsite.json"
+  ],
+  "warnings": [],
+  "n": 9,
+  "questions": [
+    {
+      "id": "goal",
+      "label": "What is our goal for this period?",
+      "short": "Goal",
+      "phrase": "the goal",
+      "aligned": 0.778,
+      "alignedCount": 7,
+      "cohesion": 0.384,
+      "answered": 9,
+      "blank": 0,
+      "camps": [
+        {
+          "label": "retention, mid-market",
+          "size": 7,
+          "share": 0.778,
+          "members": [
+            0,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "terms": [
+            "#retention",
+            "#midmarket"
+          ],
+          "quote": "Retention. Keep mid-market customers from churning.",
+          "quoteBy": 2
+        },
+        {
+          "label": "expansion",
+          "size": 1,
+          "share": 0.111,
+          "members": [
+            1
+          ],
+          "terms": [
+            "#expansion"
+          ],
+          "quote": "Stop mid-market churn and expand seats in existing accounts",
+          "quoteBy": 1
+        },
+        {
+          "label": "enterprise",
+          "size": 1,
+          "share": 0.111,
+          "members": [
+            3
+          ],
+          "terms": [
+            "#enterprise"
+          ],
+          "quote": "Move upmarket and win enterprise accounts",
+          "quoteBy": 3
+        }
+      ],
+      "consensus": "retention, mid-market",
+      "split": false,
+      "noConsensus": false
+    },
+    {
+      "id": "priority",
+      "label": "What is our single top priority?",
+      "short": "Top priority",
+      "phrase": "the top priority",
+      "aligned": 0.556,
+      "alignedCount": 5,
+      "cohesion": 0.22,
+      "answered": 9,
+      "blank": 0,
+      "camps": [
+        {
+          "label": "AI, reconciliation",
+          "size": 5,
+          "share": 0.556,
+          "members": [
+            0,
+            1,
+            5,
+            6,
+            8
+          ],
+          "terms": [
+            "#ai",
+            "#reconciliation"
+          ],
+          "quote": "AI matching for invoices, the copilot for month-end close",
+          "quoteBy": 1
+        },
+        {
+          "label": "reliability",
+          "size": 3,
+          "share": 0.333,
+          "members": [
+            2,
+            4,
+            7
+          ],
+          "terms": [
+            "#reliability"
+          ],
+          "quote": "Reliability: fix the outages and the sync incidents first",
+          "quoteBy": 2
+        },
+        {
+          "label": "integrations",
+          "size": 1,
+          "share": 0.111,
+          "members": [
+            3
+          ],
+          "terms": [
+            "#integrations"
+          ],
+          "quote": "Salesforce and NetSuite integrations so we can close big deals",
+          "quoteBy": 3
+        }
+      ],
+      "consensus": "AI, reconciliation",
+      "split": true,
+      "noConsensus": false
+    },
+    {
+      "id": "metric",
+      "label": "How will we measure success?",
+      "short": "Success metric",
+      "phrase": "the success metric",
+      "aligned": 0.333,
+      "alignedCount": 3,
+      "cohesion": 0.113,
+      "answered": 9,
+      "blank": 0,
+      "camps": [
+        {
+          "label": "retention",
+          "size": 3,
+          "share": 0.333,
+          "members": [
+            0,
+            4,
+            6
+          ],
+          "terms": [
+            "#retention"
+          ],
+          "quote": "Gross revenue retention and renewals",
+          "quoteBy": 4
+        },
+        {
+          "label": "revenue",
+          "size": 2,
+          "share": 0.222,
+          "members": [
+            3,
+            5
+          ],
+          "terms": [
+            "#revenue"
+          ],
+          "quote": "New ARR bookings, 2.4M this quarter",
+          "quoteBy": 3
+        },
+        {
+          "label": "activation",
+          "size": 2,
+          "share": 0.222,
+          "members": [
+            1,
+            7
+          ],
+          "terms": [
+            "#activation"
+          ],
+          "quote": "Activation: time to first reconciled invoice under 3 days",
+          "quoteBy": 1
+        },
+        {
+          "label": "reliability",
+          "size": 1,
+          "share": 0.111,
+          "members": [
+            2
+          ],
+          "terms": [
+            "#reliability"
+          ],
+          "quote": "Uptime 99.95% and zero sev-1 incidents",
+          "quoteBy": 2
+        },
+        {
+          "label": "satisfaction",
+          "size": 1,
+          "share": 0.111,
+          "members": [
+            8
+          ],
+          "terms": [
+            "#satisfaction"
+          ],
+          "quote": "NPS from finance admins",
+          "quoteBy": 8
+        }
+      ],
+      "consensus": "retention",
+      "split": false,
+      "noConsensus": false
+    },
+    {
+      "id": "risk",
+      "label": "What is the biggest risk?",
+      "short": "Biggest risk",
+      "phrase": "the biggest risk",
+      "aligned": 0.444,
+      "alignedCount": 4,
+      "cohesion": 0.173,
+      "answered": 8,
+      "blank": 1,
+      "camps": [
+        {
+          "label": "competitors, pricing",
+          "size": 4,
+          "share": 0.444,
+          "members": [
+            1,
+            4,
+            5,
+            8
+          ],
+          "terms": [
+            "#competition",
+            "#pricing"
+          ],
+          "quote": "Competitors undercutting our pricing",
+          "quoteBy": 1
+        },
+        {
+          "label": "capacity",
+          "size": 3,
+          "share": 0.333,
+          "members": [
+            0,
+            2,
+            7
+          ],
+          "terms": [
+            "#capacity"
+          ],
+          "quote": "Hiring: platform team capacity is stretched thin",
+          "quoteBy": 7
+        },
+        {
+          "label": "security",
+          "size": 1,
+          "share": 0.111,
+          "members": [
+            3
+          ],
+          "terms": [
+            "#security"
+          ],
+          "quote": "SOC 2 is not done and enterprise security reviews stall deals",
+          "quoteBy": 3
+        }
+      ],
+      "consensus": "competitors, pricing",
+      "split": true,
+      "noConsensus": false
+    },
+    {
+      "id": "notdoing",
+      "label": "What will we not do?",
+      "short": "Not doing",
+      "phrase": "what we will not do",
+      "aligned": 0.444,
+      "alignedCount": 4,
+      "cohesion": 0.263,
+      "answered": 7,
+      "blank": 2,
+      "camps": [
+        {
+          "label": "mobile",
+          "size": 4,
+          "share": 0.444,
+          "members": [
+            0,
+            1,
+            2,
+            6
+          ],
+          "terms": [
+            "#mobile"
+          ],
+          "quote": "Mobile app. Not this year.",
+          "quoteBy": 1
+        },
+        {
+          "label": "new markets",
+          "size": 2,
+          "share": 0.222,
+          "members": [
+            5,
+            8
+          ],
+          "terms": [
+            "#international"
+          ],
+          "quote": "No new markets or international expansion",
+          "quoteBy": 5
+        },
+        {
+          "label": "custom work",
+          "size": 1,
+          "share": 0.111,
+          "members": [
+            4
+          ],
+          "terms": [
+            "#roadmap"
+          ],
+          "quote": "Custom one-off features for single customers",
+          "quoteBy": 4
+        }
+      ],
+      "consensus": "mobile",
+      "split": false,
+      "noConsensus": false
+    }
+  ],
+  "people": [
+    {
+      "name": "Maya Chen",
+      "role": "CEO",
+      "answers": {
+        "goal": "Grow net revenue retention in the mid-market to 115%",
+        "priority": "Ship AI invoice matching so month-end close takes hours, not days",
+        "metric": "NRR above 115% by end of Q1",
+        "risk": "Engineering capacity: we are two senior engineers short",
+        "notdoing": "No native mobile app this year"
+      },
+      "distance": [
+        0.218,
+        0.187,
+        0.079,
+        1,
+        0.138
+      ],
+      "withMajority": [
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "blank": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "camp": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "meanDistance": 0.324,
+      "alignedCount": 4,
+      "outlier": false
+    },
+    {
+      "name": "Daniel Okafor",
+      "role": "VP Product",
+      "answers": {
+        "goal": "Stop mid-market churn and expand seats in existing accounts",
+        "priority": "AI matching for invoices, the copilot for month-end close",
+        "metric": "Activation: time to first reconciled invoice under 3 days",
+        "risk": "Competitors undercutting our pricing",
+        "notdoing": "Mobile app. Not this year."
+      },
+      "distance": [
+        0.733,
+        0.042,
+        1,
+        0.086,
+        0.03
+      ],
+      "withMajority": [
+        false,
+        true,
+        false,
+        true,
+        true
+      ],
+      "blank": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "camp": [
+        1,
+        0,
+        2,
+        0,
+        0
+      ],
+      "meanDistance": 0.378,
+      "alignedCount": 3,
+      "outlier": false
+    },
+    {
+      "name": "Priya Raman",
+      "role": "VP Engineering",
+      "answers": {
+        "goal": "Retention. Keep mid-market customers from churning.",
+        "priority": "Reliability: fix the outages and the sync incidents first",
+        "metric": "Uptime 99.95% and zero sev-1 incidents",
+        "risk": "Too few engineers, hiring is behind and on-call is burning people out",
+        "notdoing": "We will not build the mobile app"
+      },
+      "distance": [
+        0.077,
+        1,
+        1,
+        0.98,
+        0.138
+      ],
+      "withMajority": [
+        true,
+        false,
+        false,
+        false,
+        true
+      ],
+      "blank": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "camp": [
+        0,
+        1,
+        3,
+        1,
+        0
+      ],
+      "meanDistance": 0.639,
+      "alignedCount": 2,
+      "outlier": true
+    },
+    {
+      "name": "Tom Becker",
+      "role": "Head of Sales",
+      "answers": {
+        "goal": "Move upmarket and win enterprise accounts",
+        "priority": "Salesforce and NetSuite integrations so we can close big deals",
+        "metric": "New ARR bookings, 2.4M this quarter",
+        "risk": "SOC 2 is not done and enterprise security reviews stall deals",
+        "notdoing": ""
+      },
+      "distance": [
+        0.99,
+        0.897,
+        1,
+        1,
+        1
+      ],
+      "withMajority": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "blank": [
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "camp": [
+        2,
+        2,
+        1,
+        2,
+        -1
+      ],
+      "meanDistance": 0.977,
+      "alignedCount": 0,
+      "outlier": true
+    },
+    {
+      "name": "Sofia Alvarez",
+      "role": "Head of Customer Success",
+      "answers": {
+        "goal": "Net revenue retention up, fewer mid-market customers churning",
+        "priority": "Stability. The outages are why customers leave.",
+        "metric": "Gross revenue retention and renewals",
+        "risk": "Competitors with cheaper pricing pick off our unhappy accounts",
+        "notdoing": "Custom one-off features for single customers"
+      },
+      "distance": [
+        0.13,
+        1,
+        0.019,
+        0.215,
+        1
+      ],
+      "withMajority": [
+        true,
+        false,
+        true,
+        true,
+        false
+      ],
+      "blank": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "camp": [
+        0,
+        1,
+        0,
+        0,
+        2
+      ],
+      "meanDistance": 0.473,
+      "alignedCount": 3,
+      "outlier": false
+    },
+    {
+      "name": "Liam O'Brien",
+      "role": "Head of Marketing",
+      "answers": {
+        "goal": "Grow pipeline with new logos in mid-market",
+        "priority": "Launch the AI copilot, it is our story for the year",
+        "metric": "Pipeline and new ARR from inbound",
+        "risk": "Competitors launch AI first and we look behind",
+        "notdoing": "No new markets or international expansion"
+      },
+      "distance": [
+        0.598,
+        0.342,
+        1,
+        0.415,
+        1
+      ],
+      "withMajority": [
+        true,
+        true,
+        false,
+        true,
+        false
+      ],
+      "blank": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "camp": [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "meanDistance": 0.671,
+      "alignedCount": 3,
+      "outlier": false
+    },
+    {
+      "name": "Aisha Khan",
+      "role": "PM, Payments",
+      "answers": {
+        "goal": "Keep our mid-market customers: retention",
+        "priority": "AI invoice matching",
+        "metric": "Net revenue retention",
+        "risk": "Not sure",
+        "notdoing": "Mobile app"
+      },
+      "distance": [
+        0.106,
+        0.095,
+        0.019,
+        1,
+        0.03
+      ],
+      "withMajority": [
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "blank": [
+        false,
+        false,
+        false,
+        true,
+        false
+      ],
+      "camp": [
+        0,
+        0,
+        0,
+        -1,
+        0
+      ],
+      "meanDistance": 0.25,
+      "alignedCount": 4,
+      "outlier": false
+    },
+    {
+      "name": "Jonas Weber",
+      "role": "PM, Platform",
+      "answers": {
+        "goal": "Retain mid-market accounts and reduce churn",
+        "priority": "Pay down tech debt behind the sync outages",
+        "metric": "Activation rate in the first week after onboarding",
+        "risk": "Hiring: platform team capacity is stretched thin",
+        "notdoing": "?"
+      },
+      "distance": [
+        0.176,
+        1,
+        1,
+        1,
+        1
+      ],
+      "withMajority": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "blank": [
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "camp": [
+        0,
+        1,
+        2,
+        1,
+        -1
+      ],
+      "meanDistance": 0.835,
+      "alignedCount": 1,
+      "outlier": true
+    },
+    {
+      "name": "Hana Sato",
+      "role": "Design Lead",
+      "answers": {
+        "goal": "Mid-market retention",
+        "priority": "AI matching that people trust enough to use",
+        "metric": "NPS from finance admins",
+        "risk": "Competitors with simpler pricing",
+        "notdoing": "International launches, new markets"
+      },
+      "distance": [
+        0.085,
+        0.291,
+        1,
+        0.138,
+        1
+      ],
+      "withMajority": [
+        true,
+        true,
+        false,
+        true,
+        false
+      ],
+      "blank": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "camp": [
+        0,
+        0,
+        4,
+        0,
+        1
+      ],
+      "meanDistance": 0.503,
+      "alignedCount": 3,
+      "outlier": false
+    }
+  ],
+  "overall": 0.511,
+  "verdict": "Split",
+  "headline": "Only 33% agree on the success metric",
+  "lede": "9 people answered 5 questions for the Ledgerly Q1 2027 offsite. 7 of 9 give the same answer on the goal (retention, mid-market). On the success metric answers scatter: 5 different answers.",
+  "lowest": "metric",
+  "highest": "goal",
+  "splits": 2,
+  "outliers": 3,
+  "pairs": {
+    "matrix": [
+      [
+        1,
+        0.348,
+        0.324,
+        0.024,
+        0.263,
+        0.207,
+        0.581,
+        0.223,
+        0.207
+      ],
+      [
+        0.348,
+        1,
+        0.206,
+        0.03,
+        0.177,
+        0.195,
+        0.439,
+        0.148,
+        0.34
+      ],
+      [
+        0.324,
+        0.206,
+        1,
+        0,
+        0.355,
+        0.029,
+        0.344,
+        0.411,
+        0.179
+      ],
+      [
+        0.024,
+        0.03,
+        0,
+        1,
+        0,
+        0.192,
+        0.019,
+        0.011,
+        0.017
+      ],
+      [
+        0.263,
+        0.177,
+        0.355,
+        0,
+        1,
+        0.055,
+        0.372,
+        0.236,
+        0.286
+      ],
+      [
+        0.207,
+        0.195,
+        0.029,
+        0.192,
+        0.055,
+        1,
+        0.114,
+        0.015,
+        0.32
+      ],
+      [
+        0.581,
+        0.439,
+        0.344,
+        0.019,
+        0.372,
+        0.114,
+        1,
+        0.141,
+        0.267
+      ],
+      [
+        0.223,
+        0.148,
+        0.411,
+        0.011,
+        0.236,
+        0.015,
+        0.141,
+        1,
+        0.163
+      ],
+      [
+        0.207,
+        0.34,
+        0.179,
+        0.017,
+        0.286,
+        0.32,
+        0.267,
+        0.163,
+        1
+      ]
+    ],
+    "shared": [
+      [
+        5,
+        2,
+        3,
+        0,
+        2,
+        2,
+        4,
+        2,
+        2
+      ],
+      [
+        2,
+        5,
+        1,
+        0,
+        1,
+        2,
+        2,
+        1,
+        2
+      ],
+      [
+        3,
+        1,
+        5,
+        0,
+        2,
+        1,
+        2,
+        3,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        5,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        1,
+        2,
+        0,
+        5,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        2,
+        2,
+        1,
+        1,
+        2,
+        5,
+        2,
+        1,
+        4
+      ],
+      [
+        4,
+        2,
+        2,
+        0,
+        2,
+        2,
+        5,
+        1,
+        2
+      ],
+      [
+        2,
+        1,
+        3,
+        0,
+        2,
+        1,
+        1,
+        5,
+        1
+      ],
+      [
+        2,
+        2,
+        1,
+        0,
+        2,
+        4,
+        2,
+        1,
+        5
+      ]
+    ],
+    "closest": [
+      0,
+      6,
+      0.581
+    ],
+    "furthest": [
+      2,
+      3,
+      0
+    ]
+  },
+  "findings": [
+    {
+      "kind": "split",
+      "severity": "high",
+      "question": "priority",
+      "title": "Split on the top priority",
+      "detail": "5 say AI, reconciliation, 3 say reliability.",
+      "fix": "Get the camps in one room and choose. Rank the candidates in one meeting, staff only the first, and say out loud what moves down."
+    },
+    {
+      "kind": "split",
+      "severity": "high",
+      "question": "risk",
+      "title": "Split on the biggest risk",
+      "detail": "4 say competitors, pricing, 3 say capacity. 1 left it blank.",
+      "fix": "Get the camps in one room and choose. Run a 30-minute pre-mortem and agree which single risk gets an owner this period."
+    },
+    {
+      "kind": "scatter",
+      "severity": "high",
+      "question": "metric",
+      "title": "Only 3 of 9 agree on the success metric",
+      "detail": "5 different answers from 9 people. The most common: retention.",
+      "fix": "Choose one success metric with a baseline and a target, and put it at the top of every update."
+    },
+    {
+      "kind": "scatter",
+      "severity": "high",
+      "question": "notdoing",
+      "title": "Only 4 of 9 agree on what we will not do",
+      "detail": "3 different answers from 7 people, 2 blank. The most common: mobile.",
+      "fix": "Publish a short not-doing list and point to it when new requests arrive."
+    },
+    {
+      "kind": "blank",
+      "severity": "medium",
+      "question": "notdoing",
+      "title": "2 of 9 could not answer what we will not do",
+      "detail": "Blank or \"not sure\" answers count against alignment: if people cannot say it, they cannot act on it.",
+      "fix": "Publish a short not-doing list and point to it when new requests arrive."
+    },
+    {
+      "kind": "different-view",
+      "severity": "medium",
+      "people": [
+        3
+      ],
+      "title": "Tom Becker (Head of Sales) sees it differently",
+      "detail": "With the group on 0 of 5 questions; average distance from consensus 98%.",
+      "fix": "Talk before the plan is locked. A view this far from the rest is a blind spot for someone, and it is worth finding out whose."
+    },
+    {
+      "kind": "different-view",
+      "severity": "medium",
+      "people": [
+        7
+      ],
+      "title": "Jonas Weber (PM, Platform) sees it differently",
+      "detail": "With the group on 1 of 5 questions; average distance from consensus 84%.",
+      "fix": "Talk before the plan is locked. A view this far from the rest is a blind spot for someone, and it is worth finding out whose."
+    },
+    {
+      "kind": "different-view",
+      "severity": "medium",
+      "people": [
+        2
+      ],
+      "title": "Priya Raman (VP Engineering) sees it differently",
+      "detail": "With the group on 2 of 5 questions; average distance from consensus 64%.",
+      "fix": "Talk before the plan is locked. A view this far from the rest is a blind spot for someone, and it is worth finding out whose."
+    },
+    {
+      "kind": "pair",
+      "severity": "low",
+      "people": [
+        2,
+        3
+      ],
+      "title": "Furthest apart: Priya Raman and Tom Becker",
+      "detail": "They give the same answer on 0 of 5 questions.",
+      "fix": "Pair them on the next planning doc; a shared draft surfaces the disagreement faster than a meeting."
+    },
+    {
+      "kind": "shared",
+      "severity": "good",
+      "question": "goal",
+      "title": "Shared: the goal",
+      "detail": "7 of 9 give the same answer: retention, mid-market.",
+      "fix": "Keep repeating it. Agreement fades when nobody says it out loud."
+    }
+  ]
+}

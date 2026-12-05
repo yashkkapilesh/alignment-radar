@@ -1,0 +1,25 @@
+
+  alignment-radar  the checkout squad kickoff
+  6 people, 5 questions, 90% aligned overall (aligned)
+
+  90%  aligned across 5 questions
+  6 people answered 5 questions for the checkout squad kickoff. 6 of 6 give
+  the same answer on the goal (conversion, mobile).
+
+  Question        Agree                      Most common answer
+  Goal            ████████████████████ 100%  6/6 conversion, mobile
+  Top priority    █████████████████░░░  83%  5/6 guest checkout
+  Success metric  ████████████████████ 100%  6/6 conversion
+  Biggest risk    █████████████████░░░  83%  5/6 payments
+  Not doing       █████████████████░░░  83%  5/6 payments
+
+  Person                        With group  Distance
+  Ines Moreau, Product Manager      5 of 5       12%
+  Kofi Mensah, Engineering Lead     5 of 5       16%
+  Lena Fischer, Designer            3 of 5       53%
+  Ravi Patel, Engineer              5 of 5        6%
+  Chloe Martin, Data Analyst        5 of 5       30%
+  Sam Okoro, Engineer               4 of 5       36%
+
+  Share it   --format html -o report.html   --card card.svg   --badge
+

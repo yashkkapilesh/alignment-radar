@@ -1,0 +1,7 @@
+Timestamp,Name,Role,What is the goal of this quarter?,What is our single top priority?,How will we know we succeeded?,What is the biggest risk?,What are we explicitly not doing?
+2026-11-28 09:14,Ines Moreau,Product Manager,Raise checkout conversion on mobile web,Guest checkout without an account,Checkout conversion rate from 41% to 48%,The payments provider migration slipping,"No new payment methods beyond Apple Pay"
+2026-11-28 09:20,Kofi Mensah,Engineering Lead,Lift mobile checkout conversion,Guest checkout,Conversion rate on mobile checkout,Payments provider migration running late,No new payment methods
+2026-11-28 09:31,Lena Fischer,Designer,More people finish checkout on their phones,Let people check out as a guest,Checkout completion rate,Guest checkout hurting repeat purchase,"Not redesigning the cart page"
+2026-11-28 10:02,Ravi Patel,Engineer,Mobile checkout conversion up,Guest checkout,Conversion rate,The migration of the payments provider,No new payment methods this quarter
+2026-11-28 10:15,Chloe Martin,Data Analyst,Increase checkout conversion,Guest checkout flow,Checkout conversion with a holdout,Provider migration delays,Payment methods stay as they are
+2026-11-28 11:40,Sam Okoro,Engineer,Conversion on mobile checkout,Performance: page load on the payment step,Conversion rate and page load time,Migration to the new payments provider,"No new payment methods, no cart redesign"

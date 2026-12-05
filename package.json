@@ -1,0 +1,46 @@
+{
+  "name": "alignment-radar",
+  "version": "0.1.0",
+  "description": "Do we actually agree? Five strategy questions, a deterministic misalignment heatmap and radar for leadership teams. CLI, local survey web app, HTML report, share card. Zero dependencies.",
+  "type": "module",
+  "bin": {
+    "alignment-radar": "bin/alignment-radar.js"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./render": "./src/render/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "web/",
+    "skill/",
+    "examples/*.json",
+    "examples/*.csv",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "lint": "node scripts/lint.js",
+    "demo": "node bin/alignment-radar.js demo",
+    "examples": "node scripts/build-examples.js",
+    "web": "node bin/alignment-radar.js web"
+  },
+  "keywords": ["product-management", "alignment", "strategy", "okr", "leadership", "survey", "heatmap", "tf-idf", "cli", "deterministic"],
+  "author": "yashkkapilesh",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yashkkapilesh/alignment-radar.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yashkkapilesh/alignment-radar/issues"
+  },
+  "homepage": "https://github.com/yashkkapilesh/alignment-radar#readme"
+}

@@ -1,0 +1,25 @@
+name: New synonym group, finding rule or question set
+description: Propose synonyms that should count as the same idea, a new finding, or a question set for a different kind of team.
+labels: [rule]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options: [Synonym group, Finding rule, Question set, Stopword]
+    validations:
+      required: true
+  - type: textarea
+    id: rule
+    attributes:
+      label: Proposal
+      description: The phrases, or the deterministic rule (threshold, what it flags). It must work without an LLM.
+    validations:
+      required: true
+  - type: textarea
+    id: examples
+    attributes:
+      label: Should match / should not match
+      description: At least one real-sounding answer of each, so we can add tests and avoid merging ideas that differ.
+    validations:
+      required: true
